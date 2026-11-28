@@ -1,0 +1,146 @@
+import type { HomeDictionary } from "../types";
+
+export const tr: HomeDictionary = {
+  hero: {
+    eyebrow: "2–10 yaş için · iPhone ve iPad",
+    title: "Oynamak, öğrenmek ve hayal kurmak için",
+    highlight: "Nubbo",
+    subtitle:
+      "Çocuğunuzla birlikte büyüyen zekâ oyunları, sesli okunan hikâyeler, gerçek uyku sesleri ve ninniler; üstelik her “neden?” sorusunu yanıtlayan bir bulut köpekçik. Sakin, reklamsız, gizliliğinize saygılı ve altı dilde.",
+    secondary: "İçinde neler var?",
+    badges: ["Asla reklam yok", "Hesap gerekmez", "Kilitli çocuk modu", "Altı dil"],
+    screenshotAlt: "{app}'da bir çocuğun ana ekranı ve beş dünya: Oyunlar, Hikâyeler, Yarat, Merak ve Uyku",
+    chipLock: "Çocuk modu kilitli",
+    chipLockBody: "Yalnızca Face ID ya da PIN'iniz bitirebilir",
+    chipStory: "Sesli okunan 52 hikâye",
+    chipSleep: "Yağmur, okyanus, ninniler",
+  },
+  stats: [
+    { value: "14", label: "zekâ oyunu" },
+    { value: "52", label: "sesli okunan hikâye" },
+    { value: "164", label: "cevaplanan çocuk sorusu" },
+    { value: "32", label: "uyku sesi ve ninni" },
+  ],
+  overview: {
+    eyebrow: "Beş dünya",
+    title: "Meraklı bir çocuğun ihtiyaç duyduğu her şey, tek ve sakin bir yerde",
+    subtitle: "Her çocuk için yaşıyla birlikte bir profil ekleyin; {app} her birine uygun oyunları, hikâyeleri ve zorluk düzeyini seçer.",
+    items: [
+      { title: "Oyunlar", text: "Hafıza, şekiller, sayma, örüntüler, labirentler, kaydırmalı yapbozlar, resimli sudoku ve daha fazlası; çocuğunuz büyüdükçe zorlaşır." },
+      { title: "Hikâyeler", text: "Küçükler için resimli kitaplar, 4–7 yaş için masal zamanı ve 7–10 yaş için bölümlü kitaplar; hepsi sıcak bir sesle sesli okunur." },
+      { title: "Uyku", text: "Uyku masalları; gerçek yağmur, okyanus ve orman kayıtları, beyaz gürültü ve uyku zamanlayıcılı ninniler." },
+      { title: "Merak", text: "“Gökyüzü neden mavi?” Çocukların gerçekten sorduğu 164 soru, on konuda sade bir dille ve sesli olarak yanıtlanır." },
+      { title: "Yarat", text: "Çocuğunuzun kahramanı, yeri ve konuyu seçtiği bir Hikâye Yapıcı; ayrıca çizim ve bir renk karıştırma laboratuvarı." },
+      { title: "Büyükler", text: "Yalnızca Face ID ya da PIN'inizle bitirilebilen çocuk modu, günlük sınırlar, yatma saati ve her çocuk için bir rapor." },
+    ],
+  },
+  games: {
+    eyebrow: "Oyunlar",
+    title: "Onunla birlikte büyüyen zekâ oyunları",
+    text: "On dört oyun hafızayı, mantığı, sayıları, dili, dikkati ve uzamsal düşünmeyi geliştirir. Üç yaşındaki bir çocuk resimleri eşleştirir; dokuz yaşındaki bir çocuk ise resimli sudoku, eksik harf ve matematik hafıza oyunlarını çözer.",
+    points: [
+      "Seviyeler her çocuğun yaş grubuna ve ilerlemesine uyum sağlar",
+      "Biten her oyun için yıldızlar ve çıkartmalar",
+      "Henüz okuma bilmeyen çocuklar için sesli okuma",
+    ],
+    screenshotAlt: "{app}'daki Oyunlar dünyası: Hafıza Kartları, Şekil Dostları, Nubbo ile Say ve daha fazlası",
+  },
+  stories: {
+    eyebrow: "Hikâyeler",
+    title: "Sesli okunan 52 hikâye",
+    text: "{app} için yazılmış özgün hikâyeler: küçükler için tekrarlar ve seslerle dolu kısa resimli kitaplar, 4–7 yaş için gerçek bir sorunun çözüldüğü hikâyeler, 7–10 yaş için ipuçları ve hafif bir gerilim içeren bölümlü kitaplar.",
+    points: [
+      "Okunan kelimeler ışıl ışıl parlar",
+      "Bölümlü kitaplar kaldığınız yeri hatırlar",
+      "Sıcacık sonlar: dostluk, dürüstlük, takım çalışması",
+    ],
+    screenshotAlt: "{app}'da bir resimli kitap sayfası: deniz altında Ahtapot Ollie ve sesli okunan metin",
+  },
+  sleep: {
+    eyebrow: "Uyku",
+    title: "Huzurlu bir uyku vakti",
+    text: "Sayfa sayfa yavaşlayan, yedi ila on dakikalık on iki uyku masalı; gerçek doğa kayıtları; beyaz, pembe ve kahverengi gürültü ve yumuşak enstrümanlarla çalınan on altı ninni.",
+    points: [
+      "Çatıda yağmur, okyanus dalgaları, kedi mırıltısı, kalp atışı",
+      "15 dakikadan bütün geceye kadar uyku zamanlayıcısı",
+      "Ekran kilitliyken de çalmaya devam eder",
+    ],
+    screenshotAlt: "{app}'daki Uyku dünyası: uyku masalları, uyku sesleri ve ninniler",
+  },
+  wonder: {
+    eyebrow: "Neden, Nubbo?",
+    title: "Her “neden?” sorusuna bir cevap",
+    text: "Hayvanlar, uzay, vücudumuz, doğa, bilim, yiyecekler, duygular, makineler: Nubbo, çocukların gerçekten sorduğu 164 soruyu sade ve doğru sözcüklerle yanıtlar ve her seferinde şaşırtıcı bir bilgi ya da denenecek bir şey ekler.",
+    points: [
+      "Konuya ve yaşa göre sıralanmış önerilen sorular",
+      "Kendi sorusunu yazma, siz izin vermedikçe kapalıdır",
+      "Her cevap sesli okunur",
+    ],
+    screenshotAlt: "Yıldızlar, gezegenler, dinozorlar ve duygular hakkında sorularla “Neden, Nubbo?” ekranı",
+  },
+  maker: {
+    eyebrow: "Hikâye Yapıcı",
+    title: "Her gece kendi hikâyesi",
+    text: "Çocuğunuz bir kahraman, bir yer ve hikâyenin konusunu seçer; Nubbo da yepyeni bir hikâye anlatır. Apple Intelligence bulunan cihazlarda hikâye cihazın üzerinde yazılır; diğer tüm cihazlarda Nubbo'nun kendi çevrimdışı hikâye kitabı devreye girer.",
+    points: [
+      "Ejderhalar, robotlar, astronotlar, yavru köpekler ve daha fazlası",
+      "Her hikâye bir çocuk güvenliği filtresinden geçer",
+      "Sevilen hikâyeler kaydedilip yeniden okunabilir",
+    ],
+    screenshotAlt: "Seçilecek sekiz kahramanla “Hikâyenin kahramanı kim?” diye soran Hikâye Yapıcı",
+  },
+  parents: {
+    eyebrow: "Büyükler için",
+    title: "Kontrol sizde",
+    text: "Çocuk modu çocukları {app}'nun içinde tutar ve uygulama kapansa ya da cihaz yeniden başlasa bile açık kalır. Onu yalnızca Face ID ya da ebeveyn PIN'iniz bitirebilir. Arkasında her çocuk için kuralları ve bir raporu bulursunuz.",
+    points: [
+      "Her çocuk için günlük süre sınırı ve yatma saati",
+      "Dünyaları ya da yapay zekâ özelliklerini tek tek açıp kapatın",
+      "Dünya başına süreyi ve çalışılan becerileri görün",
+    ],
+    screenshotAlt: "{app}'da bir çocuğun raporu: oynanan dakikalar, dünya başına süre ve çalışılan beceriler",
+  },
+  privacy: {
+    eyebrow: "Güvenlik ve gizlilik",
+    title: "Çocuklar için yapıldı, ebeveynlerin içi rahat etsin diye tasarlandı",
+    subtitle: "Reklam yok, hesap yok, takip yok, sohbet yok, uygulama dışına bağlantı yok. Her şey cihazınızda kalır.",
+    items: [
+      { title: "Cihazınızda kalır", text: "Profiller, ilerleme, çizimler ve hikâyeler yalnızca iPhone'unuzda ya da iPad'inizde saklanır. Sunucu yoktur, kaydolmanız gereken bir şey de yoktur." },
+      { title: "Kilitli çocuk modu", text: "Satın almalar, ayarlar ve bağlantılar Face ID ya da PIN'inizle korunan büyükler alanındadır. Çocuklar çocuk modundan kendi başlarına çıkamaz." },
+      { title: "Nazik ve güvenli içerik", text: "Her hikâye ve cevap çocuklar için yazılmıştır. Yapay zekâ hikâyeleri cihazda üretilir ve bir çocuk güvenliği filtresinden geçirilir." },
+    ],
+  },
+  pro: {
+    eyebrow: "{app} Pro",
+    title: "Önce her şeyi deneyin, sonra karar verin",
+    subtitle: "Her dünya üç kez ücretsiz denenebilir. Pro, {app}'nun tüm dünyasını bütün aileye açar.",
+    free: "Ücretsiz",
+    freeItems: ["Her dünyada 3 deneme hakkı", "Çocuk modu ve ebeveyn kontrolleri", "İhtiyacınız kadar çocuk profili", "Asla reklam yok"],
+    proTitle: "{app} Pro",
+    proItems: [
+      "14 oyunun tamamı, tüm seviyeleriyle",
+      "Hikâye kütüphanesinin tamamı ve uyku masalları",
+      "Sınırsız Hikâye Yapıcı",
+      "Tüm uyku sesleri ve ninniler",
+      "Aylık, yıllık ya da ömür boyu",
+    ],
+    trial: "Yıllık plan ücretsiz bir haftayla başlar. Abonelikler, Apple Hesabı ayarlarınızdan iptal edilene kadar otomatik olarak yenilenir.",
+  },
+  faq: {
+    title: "Sorular",
+    items: [
+      { q: "{app} hangi yaşlar için?", a: "2–10 yaş arası çocuklar için. Her çocuğun yaşını içeren bir profili olur ve oyunlar, hikâyeler ve zorluk düzeyi buna göre değişir: küçükler için resimli kitaplar ve basit eşleştirmeler, büyük çocuklar için bölümlü kitaplar, sudoku ve eksik harf bulmacaları." },
+      { q: "Çocuklara yönelik reklam veya uygulama içi bağlantı var mı?", a: "Hayır. Hiç reklam yoktur. Satın almalar, ayarlar ve bağlantılar Face ID ya da ebeveyn PIN'iyle korunan büyükler alanındadır." },
+      { q: "{app} için internet gerekir mi?", a: "Hayır. Her şey çevrimdışı çalışır. İnternet yalnızca isteğe bağlı doğal sesi indirirseniz bir kez ve satın almalar için kullanılır." },
+      { q: "Hangi diller var?", a: "Türkçe, İngilizce, Almanca, İspanyolca, Fransızca ve Brezilya Portekizcesi: menüler, hikâyeler, oyunlar, cevaplar ve ses. Dili büyükler alanındaki ayarlardan değiştirebilirsiniz." },
+      { q: "Yapay zekâlı Hikâye Yapıcı hikâyeleri nasıl güvenli tutuyor?", a: "Apple Intelligence bulunan cihazlarda hikâyeler, Apple'ın cihaz üzerinde çalışan modeli tarafından sıkı çocuk güvenliği talimatlarıyla yazılır ve her sonuç cihazdaki bir güvenlik filtresinden geçer. Güvenli olmayan ya da kullanılamayan her şeyin yerine Nubbo'nun elle yazılmış kendi hikâye kitabı devreye girer." },
+      { q: "Çocuğum uygulamadan çıkabilir mi?", a: "Çocuk modu yalnızca Face ID ya da PIN'inizle bitirilebilir. Ana ekran hareketini de engellemek için Apple'ın Rehberli Erişim özelliğini kullanın; nasıl yapılacağını Büyükler › Güvenlik bölümünde bulabilirsiniz." },
+      { q: "Pro'nun ücreti nedir, iptal edebilir miyim?", a: "Fiyatlar satın almadan önce uygulamada gösterilir. Abonelikler otomatik olarak yenilenir ve Apple Hesabı ayarlarınızdan dilediğiniz zaman iptal edilebilir; ömür boyu seçeneği tek seferlik bir satın almadır." },
+      { q: "Hangi cihazlar destekleniyor?", a: "iOS ve iPadOS {ios} veya sonraki sürümleri yüklü iPhone ve iPad; iPad için özel bir yerleşimle." },
+    ],
+  },
+  cta: {
+    title: "Nubbo'ya merhaba deyin",
+    subtitle: "Çocuğunuzun seveceği, sizin de gönül rahatlığıyla güvenebileceğiniz oyunlar, hikâyeler ve uyku sesleri.",
+  },
+};

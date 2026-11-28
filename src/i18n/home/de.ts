@@ -1,0 +1,146 @@
+import type { HomeDictionary } from "../types";
+
+export const de: HomeDictionary = {
+  hero: {
+    eyebrow: "Für 2 bis 10 Jahre · iPhone und iPad",
+    title: "Spielen, lernen und träumen mit",
+    highlight: "Nubbo",
+    subtitle:
+      "Denkspiele, die mit Ihrem Kind mitwachsen, vorgelesene Geschichten, echte Einschlafgeräusche und Schlaflieder – und ein Wolkenhündchen, das jedes „Warum?“ beantwortet. Ruhig, werbefrei und privat, in sechs Sprachen.",
+    secondary: "Mehr entdecken",
+    badges: ["Niemals Werbung", "Kein Konto", "Gesperrter Kindermodus", "Sechs Sprachen"],
+    screenshotAlt: "Startbildschirm eines Kindes in {app} mit den fünf Welten: Spiele, Geschichten, Kreativ, Staunen und Schlafen",
+    chipLock: "Kindermodus ist gesperrt",
+    chipLockBody: "Nur Face ID oder Ihre PIN beendet ihn",
+    chipStory: "52 vorgelesene Geschichten",
+    chipSleep: "Regen, Meer, Schlaflieder",
+  },
+  stats: [
+    { value: "14", label: "Denkspiele" },
+    { value: "52", label: "vorgelesene Geschichten" },
+    { value: "164", label: "beantwortete Kinderfragen" },
+    { value: "32", label: "Schlafklänge und Schlaflieder" },
+  ],
+  overview: {
+    eyebrow: "Fünf Welten",
+    title: "Alles, was neugierige Kinder brauchen – an einem ruhigen Ort",
+    subtitle: "Legen Sie für jedes Kind ein Profil mit seinem Alter an, und {app} wählt für jedes die passenden Spiele, Geschichten und Schwierigkeitsstufen.",
+    items: [
+      { title: "Spiele", text: "Gedächtnis, Formen, Zählen, Muster, Labyrinthe, Schiebepuzzle, Bilder-Sudoku und mehr – und alles wird anspruchsvoller, während Ihr Kind wächst." },
+      { title: "Geschichten", text: "Bilderbücher für die Kleinsten, Geschichtenzeit für 4- bis 7-Jährige und Kapitelbücher für 7- bis 10-Jährige, vorgelesen mit warmer Stimme." },
+      { title: "Schlafen", text: "Gutenachtgeschichten, echte Aufnahmen von Regen, Meer und Wald, weißes Rauschen und Schlaflieder mit Schlaf-Timer." },
+      { title: "Staunen", text: "„Warum ist der Himmel blau?“ 164 echte Kinderfragen in zehn Themen, einfach beantwortet und vorgelesen." },
+      { title: "Kreativ", text: "Ein Geschichtenmacher, bei dem Ihr Kind Held, Ort und Thema wählt, dazu Malen und ein Farbmischlabor." },
+      { title: "Eltern", text: "Ein Kindermodus, den nur Face ID oder Ihre PIN beendet, Tageslimits, Schlafenszeit und ein Bericht für jedes Kind." },
+    ],
+  },
+  games: {
+    eyebrow: "Spiele",
+    title: "Denkspiele, die mitwachsen",
+    text: "Vierzehn Spiele trainieren Gedächtnis, Logik, Zahlen, Sprache, Konzentration und räumliches Denken. Mit drei Jahren sucht Ihr Kind Bilderpaare, mit neun löst es Bilder-Sudoku, ergänzt fehlende Buchstaben und findet Rechenpaare.",
+    points: [
+      "Die Level passen sich Altersstufe und Fortschritt jedes Kindes an",
+      "Sterne und Sticker für jedes geschaffte Spiel",
+      "Alles wird vorgelesen – auch für Kinder, die noch nicht lesen",
+    ],
+    screenshotAlt: "Die Welt „Spiele“ in {app} mit „Bilderpaare“, „Formenfreunde“, „Zählen mit Nubbo“ und mehr",
+  },
+  stories: {
+    eyebrow: "Geschichten",
+    title: "52 Geschichten, vorgelesen",
+    text: "Eigene Geschichten, geschrieben für {app}: kurze Bilderbücher mit Wiederholungen und Geräuschen für die Kleinsten, Geschichten mit einem echten Problem für 4- bis 7-Jährige und Kapitelbücher mit Hinweisen und sanfter Spannung für 7- bis 10-Jährige.",
+    points: [
+      "Die Wörter leuchten beim Vorlesen auf",
+      "Kapitelbücher merken sich, wo Sie aufgehört haben",
+      "Gute Enden: Freundschaft, Ehrlichkeit, Teamgeist",
+    ],
+    screenshotAlt: "Eine Bilderbuchseite in {app}: Krake Ollie unter dem Meer, der Text wird gerade vorgelesen",
+  },
+  sleep: {
+    eyebrow: "Schlafen",
+    title: "Entspannt ins Bett",
+    text: "Zwölf Gutenachtgeschichten von sieben bis zehn Minuten, die Seite für Seite ruhiger werden, echte Naturaufnahmen, weißes, rosa und braunes Rauschen und sechzehn Schlaflieder, gespielt auf sanften Instrumenten.",
+    points: [
+      "Regen auf dem Dach, Meeresrauschen, Katzenschnurren, Herzschlag",
+      "Schlaf-Timer von 15 Minuten bis zur ganzen Nacht",
+      "Läuft weiter, wenn der Bildschirm gesperrt ist",
+    ],
+    screenshotAlt: "Die Welt „Schlafen“ in {app} mit Gutenachtgeschichten, Schlafklängen und Schlafliedern",
+  },
+  wonder: {
+    eyebrow: "Warum, Nubbo?",
+    title: "Antworten auf jedes „Warum?“",
+    text: "Tiere, Weltraum, Körper, Natur, Wissenschaft, Essen, Gefühle, Maschinen: Nubbo beantwortet 164 Fragen, die Kinder wirklich stellen, in einfachen und richtigen Worten – und hat immer eine überraschende Tatsache oder etwas zum Ausprobieren dabei.",
+    points: [
+      "Vorgeschlagene Fragen, sortiert nach Thema und Alter",
+      "Eigene Fragen eintippen geht nur, wenn Sie es erlauben",
+      "Jede Antwort wird vorgelesen",
+    ],
+    screenshotAlt: "Der Bildschirm „Warum, Nubbo?“ mit Fragen zu Sternen, Planeten, Dinosauriern und Gefühlen",
+  },
+  maker: {
+    eyebrow: "Geschichtenmacher",
+    title: "Jeden Abend eine eigene Geschichte",
+    text: "Ihr Kind wählt einen Helden, einen Ort und worum es gehen soll – und Nubbo erzählt eine ganz neue Geschichte. Auf Geräten mit Apple Intelligence entsteht sie direkt auf dem Gerät, überall sonst übernimmt Nubbos eigenes Offline-Geschichtenbuch.",
+    points: [
+      "Drachen, Roboter, Astronauten, Hundewelpen und mehr",
+      "Jede Geschichte durchläuft einen Kinderschutzfilter",
+      "Lieblingsgeschichten lassen sich speichern und wieder lesen",
+    ],
+    screenshotAlt: "Der Geschichtenmacher fragt „Wer ist der Held deiner Geschichte?“ und bietet acht Helden zur Auswahl",
+  },
+  parents: {
+    eyebrow: "Für Eltern",
+    title: "Sie behalten die Kontrolle",
+    text: "Der Kindermodus hält Kinder in {app} und bleibt aktiv, auch wenn die App geschlossen oder das Gerät neu gestartet wird. Nur Face ID oder Ihre Eltern-PIN beendet ihn. Dahinter finden Sie die Regeln und einen Bericht für jedes Kind.",
+    points: [
+      "Tägliches Zeitlimit und Schlafenszeit für jedes Kind",
+      "Einzelne Welten oder KI-Funktionen ein- und ausschalten",
+      "Zeit pro Welt und geübte Fähigkeiten im Blick",
+    ],
+    screenshotAlt: "Der Bericht eines Kindes in {app} mit gespielten Minuten, Zeit pro Welt und geübten Fähigkeiten",
+  },
+  privacy: {
+    eyebrow: "Sicherheit und Datenschutz",
+    title: "Für Kinder gemacht, damit Eltern beruhigt sein können",
+    subtitle: "Keine Werbung, kein Konto, kein Tracking, keine Chats und keine Links aus der App heraus. Alles bleibt auf Ihrem Gerät.",
+    items: [
+      { title: "Bleibt auf Ihrem Gerät", text: "Profile, Fortschritte, Bilder und Geschichten werden nur auf Ihrem iPhone oder iPad gespeichert. Es gibt keinen Server und keine Registrierung." },
+      { title: "Gesperrter Kindermodus", text: "Käufe, Einstellungen und Links liegen im Elternbereich, geschützt durch Face ID oder Ihre PIN. Kinder können den Kindermodus nicht allein verlassen." },
+      { title: "Sanfte, sichere Inhalte", text: "Jede Geschichte und jede Antwort ist für Kinder geschrieben. KI-Geschichten entstehen auf dem Gerät und werden von einem Kinderschutzfilter geprüft." },
+    ],
+  },
+  pro: {
+    eyebrow: "{app} Pro",
+    title: "Erst alles ausprobieren, dann entscheiden",
+    subtitle: "Jede Welt lässt sich dreimal kostenlos ausprobieren. Pro öffnet die ganze Welt von {app} für die ganze Familie.",
+    free: "Kostenlos",
+    freeItems: ["3 Versuche in jeder Welt", "Kindermodus und Kindersicherung", "So viele Kinderprofile, wie Sie brauchen", "Niemals Werbung"],
+    proTitle: "{app} Pro",
+    proItems: [
+      "Alle 14 Spiele mit allen Levels",
+      "Die ganze Geschichtenbücherei und alle Gutenachtgeschichten",
+      "Geschichtenmacher ohne Limit",
+      "Alle Schlafklänge und Schlaflieder",
+      "Monatlich, jährlich oder lebenslang",
+    ],
+    trial: "Das Jahresabo beginnt mit einer kostenlosen Woche. Abos verlängern sich automatisch, bis Sie sie in den Einstellungen Ihres Apple Accounts kündigen.",
+  },
+  faq: {
+    title: "Häufige Fragen",
+    items: [
+      { q: "Für welches Alter ist {app} gedacht?", a: "Für Kinder von 2 bis 10 Jahren. Jedes Kind bekommt ein Profil mit seinem Alter, und Spiele, Geschichten und Schwierigkeit passen sich daran an: Bilderbücher und einfache Zuordnungsspiele für Kleinkinder, Kapitelbücher, Sudoku und Rätsel mit fehlenden Buchstaben für Größere." },
+      { q: "Gibt es Werbung oder Links für Kinder?", a: "Nein. Es gibt überhaupt keine Werbung. Käufe, Einstellungen und Links befinden sich im Elternbereich, geschützt durch Face ID oder die Eltern-PIN." },
+      { q: "Braucht {app} eine Internetverbindung?", a: "Nein. Alles funktioniert offline. Das Internet wird nur einmal genutzt, wenn Sie die optionale natürliche Stimme herunterladen, und für Käufe." },
+      { q: "Welche Sprachen gibt es?", a: "Deutsch, Englisch, Türkisch, Spanisch, Französisch und brasilianisches Portugiesisch – für Menüs, Geschichten, Spiele, Antworten und die Stimme. Die Sprache wechseln Sie in den Einstellungen im Elternbereich." },
+      { q: "Wie sorgt der KI-Geschichtenmacher für sichere Geschichten?", a: "Auf Geräten mit Apple Intelligence schreibt das On-Device-Modell von Apple die Geschichten nach strengen Kinderschutz-Vorgaben, und jedes Ergebnis durchläuft auf dem Gerät einen Sicherheitsfilter. Ist etwas nicht sicher oder nicht verfügbar, springt Nubbos eigenes, handgeschriebenes Geschichtenbuch ein." },
+      { q: "Kann mein Kind die App verlassen?", a: "Der Kindermodus lässt sich nur mit Face ID oder Ihrer PIN beenden. Um auch die Home-Geste zu sperren, nutzen Sie Apples „Geführten Zugriff“; unter Eltern › Sicherheit steht, wie das geht." },
+      { q: "Was kostet Pro, und kann ich kündigen?", a: "Die Preise sehen Sie vor dem Kauf in der App. Abos verlängern sich automatisch und lassen sich jederzeit in den Einstellungen Ihres Apple Accounts kündigen; die Option „Lebenslang“ ist ein einmaliger Kauf." },
+      { q: "Welche Geräte werden unterstützt?", a: "iPhone und iPad mit iOS bzw. iPadOS {ios} oder neuer, mit einem eigenen Layout fürs iPad." },
+    ],
+  },
+  cta: {
+    title: "Lernen Sie Nubbo kennen",
+    subtitle: "Spiele, Geschichten und Einschlafgeräusche, die Ihr Kind lieben wird – und denen Sie vertrauen können.",
+  },
+};

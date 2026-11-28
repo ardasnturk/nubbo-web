@@ -1,0 +1,146 @@
+import type { HomeDictionary } from "../types";
+
+export const en: HomeDictionary = {
+  hero: {
+    eyebrow: "For ages 2 to 10 · iPhone and iPad",
+    title: "Play, learn and dream with",
+    highlight: "Nubbo",
+    subtitle:
+      "Brain games that grow with your child, stories read aloud, real sleep sounds and lullabies, and a cloud puppy who answers every “why?”. Calm, ad-free and private, in six languages.",
+    secondary: "See what's inside",
+    badges: ["No ads, ever", "No account", "Locked kid mode", "Six languages"],
+    screenshotAlt: "A child's home screen in {app} with the five worlds: Games, Stories, Create, Wonder and Sleep",
+    chipLock: "Kid mode is locked",
+    chipLockBody: "Only Face ID or your PIN ends it",
+    chipStory: "52 stories read aloud",
+    chipSleep: "Rain, ocean, lullabies",
+  },
+  stats: [
+    { value: "14", label: "brain games" },
+    { value: "52", label: "stories read aloud" },
+    { value: "164", label: "kids' questions answered" },
+    { value: "32", label: "sleep sounds and lullabies" },
+  ],
+  overview: {
+    eyebrow: "Five worlds",
+    title: "Everything a curious child needs, in one calm place",
+    subtitle: "Add a profile for each child with their age, and {app} picks the right games, stories and difficulty for every one of them.",
+    items: [
+      { title: "Games", text: "Memory, shapes, counting, patterns, mazes, slide puzzles, picture sudoku and more, getting harder as your child grows." },
+      { title: "Stories", text: "Picture books for little ones, story time for 4 to 7 and chapter books for 7 to 10, read aloud with a warm voice." },
+      { title: "Sleep", text: "Bedtime stories, real rain, ocean and forest recordings, white noise and lullabies with a sleep timer." },
+      { title: "Wonder", text: "“Why is the sky blue?” 164 real kids' questions answered simply, out loud, in ten topics." },
+      { title: "Create", text: "A Story Maker where your child picks the hero, the place and the theme, plus drawing and a colour-mixing lab." },
+      { title: "Grown-ups", text: "Kid mode that only Face ID or your PIN can end, daily limits, bedtime and a report for each child." },
+    ],
+  },
+  games: {
+    eyebrow: "Games",
+    title: "Brain games that grow with them",
+    text: "Fourteen games train memory, logic, numbers, language, focus and spatial thinking. A three-year-old matches pictures; a nine-year-old solves picture sudoku, missing letters and math memory.",
+    points: [
+      "Levels adapt to each child's age band and progress",
+      "Stars and stickers for every finished game",
+      "Read aloud for children who don't read yet",
+    ],
+    screenshotAlt: "The Games world in {app} with Memory Match, Shape Friends, Count with Nubbo and more",
+  },
+  stories: {
+    eyebrow: "Stories",
+    title: "52 stories, read aloud",
+    text: "Original stories written for {app}: short picture books with repetition and sounds for little ones, stories with a real problem for 4 to 7, and chapter books with clues and gentle suspense for 7 to 10.",
+    points: [
+      "Words light up as they are read",
+      "Chapter books remember where you stopped",
+      "Kind endings: friendship, honesty, teamwork",
+    ],
+    screenshotAlt: "A picture book page in {app}: Ollie the octopus under the sea, with the text being read aloud",
+  },
+  sleep: {
+    eyebrow: "Sleep",
+    title: "Bedtime, made calm",
+    text: "Twelve bedtime stories of seven to ten minutes that slow down page by page, real nature recordings, white, pink and brown noise, and sixteen lullabies played on soft instruments.",
+    points: [
+      "Rain on the roof, ocean waves, a cat's purr, a heartbeat",
+      "Sleep timer from 15 minutes to all night",
+      "Keeps playing when the screen is locked",
+    ],
+    screenshotAlt: "The Sleep world in {app} with bedtime stories, sleepy sounds and lullabies",
+  },
+  wonder: {
+    eyebrow: "Why, Nubbo?",
+    title: "Answers for every “why?”",
+    text: "Animals, space, the body, nature, science, food, feelings, machines: Nubbo answers 164 questions children really ask, in simple, true words, and always adds one surprising fact or something to try.",
+    points: [
+      "Suggested questions sorted by topic and age",
+      "Typing your own question is off unless you allow it",
+      "Every answer is read aloud",
+    ],
+    screenshotAlt: "The “Why, Nubbo?” screen with questions about stars, planets, dinosaurs and feelings",
+  },
+  maker: {
+    eyebrow: "Story Maker",
+    title: "Their own story, every night",
+    text: "Your child picks a hero, a place and what the story should be about, and Nubbo tells a brand-new story. On devices with Apple Intelligence it is written on the device; everywhere else Nubbo's own offline storybook takes over.",
+    points: [
+      "Dragons, robots, astronauts, puppies and more",
+      "Every story passes a child-safety filter",
+      "Favourites can be saved and read again",
+    ],
+    screenshotAlt: "The Story Maker asking “Who is the hero of your story?” with eight heroes to choose from",
+  },
+  parents: {
+    eyebrow: "For grown-ups",
+    title: "You stay in charge",
+    text: "Kid mode keeps children inside {app} and stays on even if the app is closed or the device restarts. Only Face ID or your parent PIN ends it. Behind it you'll find the rules and a report for each child.",
+    points: [
+      "Daily time limit and bedtime for each child",
+      "Turn single worlds or AI features on and off",
+      "See time per world and the skills practised",
+    ],
+    screenshotAlt: "A child's report in {app} with minutes played, time per world and skills practised",
+  },
+  privacy: {
+    eyebrow: "Safety and privacy",
+    title: "Made for children, built for parents' peace of mind",
+    subtitle: "No ads, no accounts, no tracking, no chats and no links out of the app. Everything stays on your device.",
+    items: [
+      { title: "Stays on your device", text: "Profiles, progress, drawings and stories are stored only on your iPhone or iPad. There is no server and nothing to sign up for." },
+      { title: "Locked kid mode", text: "Purchases, settings and links are in the grown-up area behind Face ID or your PIN. Children can't leave kid mode on their own." },
+      { title: "Gentle, safe content", text: "Every story and answer is written for children. AI stories are made on the device and checked by a child-safety filter." },
+    ],
+  },
+  pro: {
+    eyebrow: "{app} Pro",
+    title: "Try everything, then decide",
+    subtitle: "Every world can be tried three times for free. Pro opens the whole world of {app} for the whole family.",
+    free: "Free",
+    freeItems: ["3 tries in every world", "Kid mode and parental controls", "Every child profile you need", "No ads, ever"],
+    proTitle: "{app} Pro",
+    proItems: [
+      "All 14 games with every level",
+      "The full story library and bedtime stories",
+      "Story Maker without limits",
+      "All sleep sounds and lullabies",
+      "Monthly, yearly or lifetime",
+    ],
+    trial: "The yearly plan starts with a free week. Subscriptions renew automatically until cancelled in your Apple Account settings.",
+  },
+  faq: {
+    title: "Questions",
+    items: [
+      { q: "Which ages is {app} for?", a: "Children aged 2 to 10. Each child gets a profile with their age, and the games, stories and difficulty change with it: picture books and simple matching for toddlers, chapter books, sudoku and missing-letter puzzles for older kids." },
+      { q: "Are there ads or in-app links for children?", a: "No. There are no ads at all. Purchases, settings and links sit in the grown-up area behind Face ID or the parent PIN." },
+      { q: "Does {app} need the internet?", a: "No. Everything works offline. The internet is only used once if you download the optional natural voice, and for purchases." },
+      { q: "Which languages are included?", a: "English, Turkish, German, Spanish, French and Brazilian Portuguese: menus, stories, games, answers and the voice. You can switch in the grown-up settings." },
+      { q: "How does the AI Story Maker keep stories safe?", a: "On devices with Apple Intelligence, stories are written by Apple's on-device model with strict child-safety instructions, and every result passes a safety filter on the device. Anything unsafe or unavailable falls back to Nubbo's own hand-written storybook." },
+      { q: "Can my child leave the app?", a: "Kid mode can only be ended with Face ID or your PIN. To block the Home gesture too, use Apple's Guided Access; Grown-ups › Safety shows how." },
+      { q: "What does Pro cost and can I cancel?", a: "Prices are shown in the app before you buy. Subscriptions renew automatically and can be cancelled any time in your Apple Account settings; the lifetime option is a one-time purchase." },
+      { q: "Which devices are supported?", a: "iPhone and iPad with iOS and iPadOS {ios} or later, with a special layout for iPad." },
+    ],
+  },
+  cta: {
+    title: "Say hello to Nubbo",
+    subtitle: "Games, stories and sleep sounds your child will love and you can trust.",
+  },
+};

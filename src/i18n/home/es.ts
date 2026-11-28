@@ -1,0 +1,146 @@
+import type { HomeDictionary } from "../types";
+
+export const es: HomeDictionary = {
+  hero: {
+    eyebrow: "De 2 a 10 años · iPhone y iPad",
+    title: "Juega, aprende y sueña con",
+    highlight: "Nubbo",
+    subtitle:
+      "Juegos de lógica que crecen con tu hijo, cuentos leídos en voz alta, sonidos reales para dormir y canciones de cuna, y un perrito nube que responde a cada «¿por qué?». Tranquila, sin anuncios y privada, en seis idiomas.",
+    secondary: "Descubre lo que incluye",
+    badges: ["Nunca con anuncios", "Sin cuenta", "Modo niños bloqueado", "Seis idiomas"],
+    screenshotAlt: "La pantalla de inicio de un niño en {app} con los cinco mundos: Juegos, Cuentos, Crear, Curiosidad y Dormir",
+    chipLock: "Modo niños bloqueado",
+    chipLockBody: "Solo Face ID o tu PIN lo terminan",
+    chipStory: "52 cuentos leídos en voz alta",
+    chipSleep: "Lluvia, mar, canciones de cuna",
+  },
+  stats: [
+    { value: "14", label: "juegos de lógica" },
+    { value: "52", label: "cuentos leídos en voz alta" },
+    { value: "164", label: "preguntas de niños con respuesta" },
+    { value: "32", label: "sonidos para dormir y canciones de cuna" },
+  ],
+  overview: {
+    eyebrow: "Cinco mundos",
+    title: "Todo lo que necesita un niño curioso, en un solo lugar tranquilo",
+    subtitle: "Crea un perfil para cada niño con su edad y {app} elegirá los juegos, los cuentos y la dificultad adecuados para cada uno.",
+    items: [
+      { title: "Juegos", text: "Memoria, formas, contar, series, laberintos, puzles deslizantes, sudoku de dibujos y mucho más, cada vez más difíciles a medida que tu hijo crece." },
+      { title: "Cuentos", text: "Libros ilustrados para los más pequeños, la hora del cuento para niños de 4 a 7 años y libros por capítulos para los de 7 a 10, leídos en voz alta con una voz cálida." },
+      { title: "Dormir", text: "Cuentos para dormir, grabaciones reales de lluvia, mar y bosque, ruido blanco y canciones de cuna con temporizador." },
+      { title: "Curiosidad", text: "«¿Por qué el cielo es azul?» 164 preguntas reales de niños con respuestas sencillas, en voz alta y en diez temas." },
+      { title: "Crear", text: "Un Creador de cuentos en el que tu hijo elige al protagonista, el lugar y el tema, además de dibujo y un laboratorio para mezclar colores." },
+      { title: "Adultos", text: "Un modo niños que solo Face ID o tu PIN pueden terminar, límites diarios, hora de dormir y un informe de cada niño." },
+    ],
+  },
+  games: {
+    eyebrow: "Juegos",
+    title: "Juegos de lógica que crecen con ellos",
+    text: "Catorce juegos que entrenan la memoria, la lógica, los números, el lenguaje, la atención y el pensamiento espacial. Un niño de tres años une parejas de dibujos; uno de nueve resuelve sudokus de dibujos, encuentra la letra que falta y juega a la memoria con sumas.",
+    points: [
+      "Los niveles se adaptan a la edad y al progreso de cada niño",
+      "Estrellas y pegatinas por cada juego terminado",
+      "Todo se lee en voz alta para quienes aún no saben leer",
+    ],
+    screenshotAlt: "El mundo Juegos de {app} con Parejas de memoria, Amigas formas, Cuenta con Nubbo y más",
+  },
+  stories: {
+    eyebrow: "Cuentos",
+    title: "52 cuentos leídos en voz alta",
+    text: "Cuentos originales escritos para {app}: libros ilustrados cortos, con repeticiones y sonidos, para los más pequeños; cuentos con un problema de verdad para niños de 4 a 7 años, y libros por capítulos con pistas y un suspense suave para los de 7 a 10.",
+    points: [
+      "Las palabras se iluminan a medida que se leen",
+      "Los libros por capítulos recuerdan dónde te quedaste",
+      "Finales bonitos: amistad, sinceridad y trabajo en equipo",
+    ],
+    screenshotAlt: "Una página de un libro ilustrado en {app}: el pulpo Ollie bajo el mar, con el texto leído en voz alta",
+  },
+  sleep: {
+    eyebrow: "Dormir",
+    title: "La hora de dormir, con calma",
+    text: "Doce cuentos para dormir de siete a diez minutos que van bajando el ritmo página a página, grabaciones reales de la naturaleza, ruido blanco, rosa y marrón, y dieciséis canciones de cuna tocadas con instrumentos suaves.",
+    points: [
+      "Lluvia en el tejado, olas del mar, el ronroneo de un gato, un latido",
+      "Temporizador de 15 minutos a toda la noche",
+      "Sigue sonando con la pantalla bloqueada",
+    ],
+    screenshotAlt: "El mundo Dormir de {app} con cuentos para dormir, sonidos para dormir y canciones de cuna",
+  },
+  wonder: {
+    eyebrow: "¿Por qué, Nubbo?",
+    title: "Respuestas para cada «¿por qué?»",
+    text: "Animales, el espacio, el cuerpo, la naturaleza, la ciencia, la comida, las emociones, las máquinas: Nubbo responde a 164 preguntas que los niños hacen de verdad, con palabras sencillas y ciertas, y siempre añade un dato sorprendente o algo para probar.",
+    points: [
+      "Preguntas sugeridas ordenadas por tema y edad",
+      "Escribir preguntas propias está desactivado salvo que lo permitas",
+      "Todas las respuestas se leen en voz alta",
+    ],
+    screenshotAlt: "La pantalla «¿Por qué, Nubbo?» con preguntas sobre las estrellas, los planetas, los dinosaurios y las emociones",
+  },
+  maker: {
+    eyebrow: "Creador de cuentos",
+    title: "Su propio cuento, cada noche",
+    text: "Tu hijo elige un protagonista, un lugar y de qué tratará el cuento, y Nubbo cuenta una historia totalmente nueva. En los dispositivos con Apple Intelligence se escribe en el propio dispositivo; en todos los demás, se encarga el libro de cuentos sin conexión de Nubbo.",
+    points: [
+      "Dragones, robots, astronautas, perritos y mucho más",
+      "Cada cuento pasa por un filtro de seguridad infantil",
+      "Los favoritos se pueden guardar y volver a leer",
+    ],
+    screenshotAlt: "El Creador de cuentos preguntando «¿Quién protagoniza tu cuento?» con ocho protagonistas para elegir",
+  },
+  parents: {
+    eyebrow: "Para adultos",
+    title: "Tú tienes el control",
+    text: "El modo niños mantiene a los niños dentro de {app} y sigue activo aunque se cierre la app o se reinicie el dispositivo. Solo Face ID o tu PIN parental lo terminan. Detrás encontrarás las reglas y un informe de cada niño.",
+    points: [
+      "Límite de tiempo diario y hora de dormir para cada niño",
+      "Activa o desactiva mundos concretos o las funciones de IA",
+      "Consulta el tiempo en cada mundo y las habilidades practicadas",
+    ],
+    screenshotAlt: "El informe de un niño en {app} con los minutos jugados, el tiempo en cada mundo y las habilidades practicadas",
+  },
+  privacy: {
+    eyebrow: "Seguridad y privacidad",
+    title: "Hecha para los niños, pensada para la tranquilidad de los padres",
+    subtitle: "Sin anuncios, sin cuentas, sin rastreo, sin chats y sin enlaces que lleven fuera de la app. Todo se queda en tu dispositivo.",
+    items: [
+      { title: "Se queda en tu dispositivo", text: "Los perfiles, el progreso, los dibujos y los cuentos se guardan solo en tu iPhone o iPad. No hay servidor ni nada en lo que registrarse." },
+      { title: "Modo niños bloqueado", text: "Las compras, los ajustes y los enlaces están en la zona de adultos, protegida con Face ID o tu PIN. Los niños no pueden salir del modo niños por su cuenta." },
+      { title: "Contenido amable y seguro", text: "Cada cuento y cada respuesta están escritos para niños. Los cuentos con IA se crean en el dispositivo y pasan por un filtro de seguridad infantil." },
+    ],
+  },
+  pro: {
+    eyebrow: "{app} Pro",
+    title: "Pruébalo todo y luego decide",
+    subtitle: "Cada mundo se puede probar gratis tres veces. Pro abre todo el mundo de {app} para toda la familia.",
+    free: "Gratis",
+    freeItems: ["3 intentos en cada mundo", "Modo niños y control parental", "Todos los perfiles de niños que necesites", "Nunca con anuncios"],
+    proTitle: "{app} Pro",
+    proItems: [
+      "Los 14 juegos con todos sus niveles",
+      "La biblioteca completa de cuentos y los cuentos para dormir",
+      "Creador de cuentos sin límites",
+      "Todos los sonidos para dormir y canciones de cuna",
+      "Mensual, anual o de por vida",
+    ],
+    trial: "El plan anual empieza con una semana gratis. Las suscripciones se renuevan automáticamente hasta que las canceles en los ajustes de tu cuenta de Apple.",
+  },
+  faq: {
+    title: "Preguntas",
+    items: [
+      { q: "¿Para qué edades es {app}?", a: "Para niños de 2 a 10 años. Cada niño tiene un perfil con su edad, y los juegos, los cuentos y la dificultad cambian según ella: libros ilustrados y parejas sencillas para los más pequeños, y libros por capítulos, sudokus y juegos de la letra que falta para los mayores." },
+      { q: "¿Hay anuncios o enlaces dentro de la app para los niños?", a: "No. No hay ningún anuncio. Las compras, los ajustes y los enlaces están en la zona de adultos, protegida con Face ID o con el PIN parental." },
+      { q: "¿{app} necesita internet?", a: "No. Todo funciona sin conexión. Internet solo se usa una vez si descargas la voz natural opcional, y para las compras." },
+      { q: "¿Qué idiomas incluye?", a: "Inglés, turco, alemán, español, francés y portugués de Brasil: menús, cuentos, juegos, respuestas y la voz. Puedes cambiarlo en los ajustes de adultos." },
+      { q: "¿Cómo mantiene seguros los cuentos el Creador de cuentos con IA?", a: "En los dispositivos con Apple Intelligence, los cuentos los escribe el modelo de Apple en el propio dispositivo siguiendo instrucciones estrictas de seguridad infantil, y cada resultado pasa por un filtro de seguridad en el dispositivo. Si algo no es seguro o no está disponible, se recurre al libro de cuentos de Nubbo, escrito a mano." },
+      { q: "¿Puede mi hijo salir de la app?", a: "Solo se puede salir del modo niños con Face ID o tu PIN. Para bloquear también el gesto de inicio, usa el Acceso Guiado de Apple; en Adultos › Seguridad te explicamos cómo." },
+      { q: "¿Cuánto cuesta Pro y puedo cancelarlo?", a: "Los precios se muestran en la app antes de comprar. Las suscripciones se renuevan automáticamente y puedes cancelarlas cuando quieras en los ajustes de tu cuenta de Apple; la opción de por vida es una compra única." },
+      { q: "¿Qué dispositivos son compatibles?", a: "iPhone y iPad con iOS y iPadOS {ios} o posterior, con un diseño especial para iPad." },
+    ],
+  },
+  cta: {
+    title: "Saluda a Nubbo",
+    subtitle: "Juegos, cuentos y sonidos para dormir que a tu hijo le encantarán y en los que puedes confiar.",
+  },
+};

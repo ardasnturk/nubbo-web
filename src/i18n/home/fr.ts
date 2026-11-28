@@ -1,0 +1,146 @@
+import type { HomeDictionary } from "../types";
+
+export const fr: HomeDictionary = {
+  hero: {
+    eyebrow: "De 2 à 10 ans · iPhone et iPad",
+    title: "Jouer, apprendre et rêver avec",
+    highlight: "Nubbo",
+    subtitle:
+      "Des jeux de réflexion qui grandissent avec votre enfant, des histoires lues à voix haute, de vrais sons pour dormir, des berceuses et un chiot-nuage qui répond à tous les « pourquoi ? ». Calme, sans pub et respectueux de la vie privée, en six langues.",
+    secondary: "Découvrir le contenu",
+    badges: ["Jamais de pub", "Sans compte", "Mode enfant verrouillé", "Six langues"],
+    screenshotAlt: "L’écran d’accueil d’un enfant dans {app}, avec les cinq univers : Jeux, Histoires, Créer, Curiosité et Dodo",
+    chipLock: "Mode enfant verrouillé",
+    chipLockBody: "Seuls Face ID ou votre code peuvent l’arrêter",
+    chipStory: "52 histoires lues à voix haute",
+    chipSleep: "Pluie, océan, berceuses",
+  },
+  stats: [
+    { value: "14", label: "jeux de réflexion" },
+    { value: "52", label: "histoires lues à voix haute" },
+    { value: "164", label: "questions d’enfants, avec leur réponse" },
+    { value: "32", label: "sons pour dormir et berceuses" },
+  ],
+  overview: {
+    eyebrow: "Cinq univers",
+    title: "Tout ce dont un enfant curieux a besoin, dans un seul endroit apaisant",
+    subtitle: "Créez un profil pour chaque enfant avec son âge, et {app} choisit pour chacun les jeux, les histoires et le niveau de difficulté qui lui conviennent.",
+    items: [
+      { title: "Jeux", text: "Mémoire, formes, calcul, suites logiques, labyrinthes, taquin, sudoku en images et bien plus, de plus en plus difficiles à mesure que votre enfant grandit." },
+      { title: "Histoires", text: "Des albums illustrés pour les petits, l’heure des histoires pour les 4–7 ans et des romans en chapitres pour les 7–10 ans, lus à voix haute par une voix chaleureuse." },
+      { title: "Dodo", text: "Des histoires du soir, de vrais enregistrements de pluie, d’océan et de forêt, du bruit blanc et des berceuses, avec un minuteur de sommeil." },
+      { title: "Curiosité", text: "« Pourquoi le ciel est-il bleu ? » 164 vraies questions d’enfants, avec des réponses simples lues à voix haute, en dix thèmes." },
+      { title: "Créer", text: "Une Fabrique à histoires où votre enfant choisit le héros, le lieu et le thème, mais aussi le dessin et un labo de mélange des couleurs." },
+      { title: "Parents", text: "Un mode enfant que seuls Face ID ou votre code peuvent arrêter, des limites quotidiennes, l’heure du coucher et un rapport pour chaque enfant." },
+    ],
+  },
+  games: {
+    eyebrow: "Jeux",
+    title: "Des jeux de réflexion qui grandissent avec votre enfant",
+    text: "Quatorze jeux pour entraîner la mémoire, la logique, les nombres, le langage, la concentration et le repérage dans l’espace. À trois ans, on associe des images ; à neuf ans, on résout des sudokus en images, on retrouve la lettre manquante et on joue aux cartes mémoire de calcul.",
+    points: [
+      "Les niveaux s’adaptent à la tranche d’âge et aux progrès de chaque enfant",
+      "Des étoiles et des autocollants pour chaque partie terminée",
+      "Tout est lu à voix haute pour les enfants qui ne savent pas encore lire",
+    ],
+    screenshotAlt: "L’univers Jeux dans {app}, avec Jeu de mémoire, Les formes copines, Compte avec Nubbo et bien d’autres",
+  },
+  stories: {
+    eyebrow: "Histoires",
+    title: "52 histoires lues à voix haute",
+    text: "Des histoires originales écrites pour {app} : de courts albums illustrés pleins de répétitions et de bruitages pour les petits, des histoires avec un vrai problème à résoudre pour les 4–7 ans, et des romans en chapitres avec des indices et un brin de suspense pour les 7–10 ans.",
+    points: [
+      "Les mots s’illuminent au fil de la lecture",
+      "Les romans en chapitres retiennent où l’on s’est arrêté",
+      "Des fins bienveillantes : amitié, honnêteté, entraide",
+    ],
+    screenshotAlt: "Une page d’album illustré dans {app} : Ollie le poulpe sous la mer, avec le texte lu à voix haute",
+  },
+  sleep: {
+    eyebrow: "Dodo",
+    title: "Un coucher tout en douceur",
+    text: "Douze histoires du soir de sept à dix minutes qui ralentissent page après page, de vrais enregistrements de la nature, du bruit blanc, rose et brun, et seize berceuses jouées sur des instruments doux.",
+    points: [
+      "Pluie sur le toit, vagues de l’océan, ronronnement de chat, battements de cœur",
+      "Minuteur de sommeil de 15 minutes à toute la nuit",
+      "Le son continue même quand l’écran est verrouillé",
+    ],
+    screenshotAlt: "L’univers Dodo dans {app}, avec les histoires du soir, les sons pour dormir et les berceuses",
+  },
+  wonder: {
+    eyebrow: "Pourquoi, Nubbo ?",
+    title: "Une réponse à chaque « pourquoi ? »",
+    text: "Animaux, espace, corps humain, nature, sciences, alimentation, émotions, machines : Nubbo répond à 164 questions que les enfants posent vraiment, avec des mots simples et justes, et ajoute toujours une anecdote surprenante ou une petite expérience à tenter.",
+    points: [
+      "Des questions suggérées, classées par thème et par âge",
+      "La saisie de questions libres reste désactivée, sauf si vous l’autorisez",
+      "Chaque réponse est lue à voix haute",
+    ],
+    screenshotAlt: "L’écran « Pourquoi, Nubbo ? » avec des questions sur les étoiles, les planètes, les dinosaures et les émotions",
+  },
+  maker: {
+    eyebrow: "Fabrique à histoires",
+    title: "Une histoire bien à eux, chaque soir",
+    text: "Votre enfant choisit un héros, un lieu et le sujet de l’histoire, et Nubbo raconte une histoire toute neuve. Sur les appareils compatibles avec Apple Intelligence, elle est écrite directement sur l’appareil ; partout ailleurs, c’est le livre d’histoires hors ligne de Nubbo qui prend le relais.",
+    points: [
+      "Dragons, robots, astronautes, chiots et bien d’autres",
+      "Chaque histoire passe par un filtre de sécurité pour enfants",
+      "Les histoires préférées peuvent être enregistrées et relues",
+    ],
+    screenshotAlt: "La Fabrique à histoires demande « Qui est le héros de ton histoire ? », avec huit héros au choix",
+  },
+  parents: {
+    eyebrow: "Pour les parents",
+    title: "Vous gardez le contrôle",
+    text: "Le mode enfant garde les enfants dans {app} et reste actif même si l’application est fermée ou si l’appareil redémarre. Seuls Face ID ou votre code parental permettent d’en sortir. Derrière, vous trouverez les règles et un rapport pour chaque enfant.",
+    points: [
+      "Limite de temps quotidienne et heure du coucher pour chaque enfant",
+      "Activez ou désactivez chaque univers ou les fonctions d’IA",
+      "Le temps passé par univers et les compétences travaillées",
+    ],
+    screenshotAlt: "Le rapport d’un enfant dans {app}, avec les minutes de jeu, le temps par monde et les compétences travaillées",
+  },
+  privacy: {
+    eyebrow: "Sécurité et vie privée",
+    title: "Pensé pour les enfants, conçu pour la tranquillité des parents",
+    subtitle: "Pas de pub, pas de compte, pas de pistage, pas de chat et aucun lien vers l’extérieur de l’application. Tout reste sur votre appareil.",
+    items: [
+      { title: "Tout reste sur votre appareil", text: "Les profils, les progrès, les dessins et les histoires sont enregistrés uniquement sur votre iPhone ou votre iPad. Il n’y a pas de serveur, ni d’inscription." },
+      { title: "Mode enfant verrouillé", text: "Les achats, les réglages et les liens se trouvent dans l’espace parents, protégé par Face ID ou votre code. Les enfants ne peuvent pas quitter le mode enfant seuls." },
+      { title: "Des contenus doux et sûrs", text: "Chaque histoire et chaque réponse sont écrites pour les enfants. Les histoires IA sont créées sur l’appareil et vérifiées par un filtre de sécurité pour enfants." },
+    ],
+  },
+  pro: {
+    eyebrow: "{app} Pro",
+    title: "Essayez tout, puis décidez",
+    subtitle: "Chaque univers peut être essayé trois fois gratuitement. Pro ouvre tout l’univers de {app} à toute la famille.",
+    free: "Gratuit",
+    freeItems: ["3 essais dans chaque univers", "Mode enfant et contrôle parental", "Autant de profils enfants que nécessaire", "Jamais de pub"],
+    proTitle: "{app} Pro",
+    proItems: [
+      "Les 14 jeux avec tous leurs niveaux",
+      "Toute la bibliothèque d’histoires et les histoires du soir",
+      "La Fabrique à histoires sans limites",
+      "Tous les sons pour dormir et toutes les berceuses",
+      "Mensuel, annuel ou à vie",
+    ],
+    trial: "L’abonnement annuel commence par une semaine gratuite. Les abonnements se renouvellent automatiquement jusqu’à leur résiliation dans les réglages de votre compte Apple.",
+  },
+  faq: {
+    title: "Questions fréquentes",
+    items: [
+      { q: "À quel âge s’adresse {app} ?", a: "Aux enfants de 2 à 10 ans. Chaque enfant a un profil avec son âge, et les jeux, les histoires et la difficulté s’adaptent en conséquence : albums illustrés et associations simples pour les tout-petits, romans en chapitres, sudokus et lettres manquantes pour les plus grands." },
+      { q: "Y a-t-il des pubs ou des liens dans l’application pour les enfants ?", a: "Non. Il n’y a aucune publicité. Les achats, les réglages et les liens se trouvent dans l’espace parents, protégé par Face ID ou le code parental." },
+      { q: "{app} a-t-il besoin d’Internet ?", a: "Non. Tout fonctionne hors ligne. Internet ne sert qu’une seule fois, si vous téléchargez la voix naturelle facultative, ainsi que pour les achats." },
+      { q: "Quelles langues sont disponibles ?", a: "Anglais, turc, allemand, espagnol, français et portugais du Brésil : menus, histoires, jeux, réponses et voix. Vous pouvez changer de langue dans les réglages de l’espace parents." },
+      { q: "Comment la Fabrique à histoires IA veille-t-elle à la sécurité des histoires ?", a: "Sur les appareils compatibles avec Apple Intelligence, les histoires sont écrites par le modèle d’Apple qui fonctionne sur l’appareil, avec des consignes strictes de sécurité pour enfants, et chaque résultat passe par un filtre de sécurité sur l’appareil. Tout ce qui n’est pas sûr ou pas disponible est remplacé par le livre d’histoires de Nubbo, écrit à la main." },
+      { q: "Mon enfant peut-il quitter l’application ?", a: "Le mode enfant ne peut être arrêté qu’avec Face ID ou votre code. Pour bloquer aussi le geste d’accueil, utilisez l’Accès guidé d’Apple ; Parents › Sécurité explique comment faire." },
+      { q: "Combien coûte Pro, et puis-je résilier ?", a: "Les prix sont affichés dans l’application avant l’achat. Les abonnements se renouvellent automatiquement et peuvent être résiliés à tout moment dans les réglages de votre compte Apple ; l’option à vie est un achat unique." },
+      { q: "Quels appareils sont compatibles ?", a: "iPhone et iPad sous iOS et iPadOS {ios} ou version ultérieure, avec une mise en page spéciale pour l’iPad." },
+    ],
+  },
+  cta: {
+    title: "Dites bonjour à Nubbo",
+    subtitle: "Des jeux, des histoires et des sons pour dormir que votre enfant va adorer, et auxquels vous pouvez vous fier.",
+  },
+};
