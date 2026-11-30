@@ -116,7 +116,7 @@ export const es: BaseDictionary = {
       {
         title: "5. Contenido y créditos",
         paragraphs: [
-          "Los cuentos, juegos, preguntas y respuestas de {app} se escribieron para la app. Las canciones de cuna son melodías tradicionales de dominio público, arregladas para la app e interpretadas con instrumentos muestreados de licencia libre (GeneralUser GS). Los sonidos de la naturaleza son grabaciones publicadas bajo la dedicación al dominio público CC0. Encontrarás todos los créditos en la app, en Adultos › Información y privacidad.",
+          "Los juegos, los cuentos propios de Nubbo y las respuestas de Curiosidad se escribieron para {app}. Los cuentos clásicos son historias de dominio público (como las de los hermanos Grimm, Hans Christian Andersen, Esopo y cuentos populares de muchos países) contadas de nuevo para niños pequeños, con ilustraciones nuevas. Los libros ilustrados del mundo tienen licencia abierta CC BY 4.0 y se adaptaron y tradujeron para {app}; cada libro indica sus autores, ilustradores y fuente. Los documentales de la hora de comer usan fotos de dominio público y con licencia abierta, acreditadas en la app. Las nanas y canciones son melodías tradicionales de dominio público arregladas para la app y tocadas con instrumentos muestreados de licencia libre (GeneralUser GS). Los sonidos de la naturaleza son grabaciones publicadas bajo la dedicación de dominio público CC0. Todos los créditos están en la app, en Adultos › Información y privacidad › Créditos de cuentos, fotos y música.",
         ],
       },
       { title: "6. Contacto", paragraphs: ["Preguntas sobre estas condiciones: {email}."] },

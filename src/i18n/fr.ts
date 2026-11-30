@@ -116,7 +116,7 @@ export const fr: BaseDictionary = {
       {
         title: "5. Contenus et crédits",
         paragraphs: [
-          "Les histoires, les jeux, les questions et les réponses de {app} ont été écrits pour l’application. Les berceuses sont des mélodies traditionnelles du domaine public, arrangées pour l’application et jouées avec des instruments échantillonnés sous licence libre (GeneralUser GS). Les sons de la nature sont des enregistrements publiés sous la dédicace au domaine public CC0. L’ensemble des crédits figure dans l’application, sous Parents › À propos et confidentialité.",
+          "Les jeux, les histoires de Nubbo et les réponses de Curiosité ont été écrits pour {app}. Les contes classiques sont des histoires du domaine public (des frères Grimm, de Hans Christian Andersen, d’Ésope et des contes populaires de nombreux pays) racontées à nouveau pour les petits, avec de nouvelles illustrations. Les albums du monde entier sont sous licence libre CC BY 4.0 et ont été adaptés et traduits pour {app} ; chaque livre indique ses auteurs, ses illustrateurs et sa source. Les films nature de l’heure du repas utilisent des photos du domaine public ou sous licence libre, créditées dans l’app. Les berceuses et les chansons sont des mélodies traditionnelles du domaine public arrangées pour l’app et jouées avec des instruments échantillonnés sous licence libre (GeneralUser GS). Les sons de la nature sont des enregistrements publiés sous la dédicace au domaine public CC0. Tous les crédits figurent dans l’app, dans Parents › À propos et confidentialité › Crédits des histoires, photos et musiques.",
         ],
       },
       { title: "6. Contact", paragraphs: ["Questions sur les présentes conditions : {email}."] },

@@ -116,7 +116,7 @@ export const de: BaseDictionary = {
       {
         title: "5. Inhalte und Quellenangaben",
         paragraphs: [
-          "Die Geschichten, Spiele, Fragen und Antworten in {app} wurden für die App geschrieben. Die Schlaflieder sind traditionelle, gemeinfreie Melodien, die für die App arrangiert und auf frei lizenzierten gesampelten Instrumenten (GeneralUser GS) gespielt werden. Die Naturklänge sind Aufnahmen, die unter der Gemeinfreiheitserklärung CC0 veröffentlicht wurden. Alle Quellenangaben finden Sie in der App unter Eltern › Info & Datenschutz.",
+          "Die Spiele, Nubbos eigene Geschichten und die Staunen-Antworten wurden für {app} geschrieben. Klassische Märchen sind gemeinfreie Geschichten (etwa von den Brüdern Grimm, Hans Christian Andersen, Äsop sowie Volksmärchen aus vielen Ländern), für kleine Kinder neu erzählt und neu illustriert. Die Bilderbücher aus aller Welt stehen unter der freien Lizenz CC BY 4.0 und wurden für {app} bearbeitet und übersetzt; jedes Buch nennt seine Autorinnen und Autoren, Illustratorinnen und Illustratoren sowie die Quelle. Die Naturfilme der Essenszeit verwenden gemeinfreie und frei lizenzierte Fotos, die in der App nachgewiesen sind. Schlaflieder und Lieder sind traditionelle, gemeinfreie Melodien, für die App arrangiert und mit frei lizenzierten gesampelten Instrumenten (GeneralUser GS) gespielt. Naturgeräusche sind Aufnahmen unter der CC0-Gemeinfreiheitserklärung. Alle Nachweise stehen in der App unter Eltern › Info & Datenschutz › Nachweise für Geschichten, Fotos und Musik.",
         ],
       },
       { title: "6. Kontakt", paragraphs: ["Fragen zu diesen Bedingungen: {email}."] },

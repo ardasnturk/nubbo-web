@@ -116,7 +116,7 @@ export const en: BaseDictionary = {
       {
         title: "5. Content and credits",
         paragraphs: [
-          "The stories, games, questions and answers in {app} were written for the app. Lullabies are traditional public-domain melodies arranged for the app and played on freely licensed sampled instruments (GeneralUser GS). Nature sounds are recordings released under the CC0 public-domain dedication. Full credits are in the app under Grown-ups › About & privacy.",
+          "The games, Nubbo's own stories and the Wonder answers were written for {app}. Classic tales are public-domain stories (such as the Brothers Grimm, Hans Christian Andersen, Aesop and folk tales from many countries) retold for young children, with new illustrations. Picture books from around the world are openly licensed under CC BY 4.0 and were adapted and translated for {app}; every book names its authors, illustrators and source. Mealtime films use public-domain and openly licensed photos, credited in the app. Lullabies and songs are traditional public-domain melodies arranged for the app and played on freely licensed sampled instruments (GeneralUser GS). Nature sounds are recordings released under the CC0 public-domain dedication. Full credits are in the app under Grown-ups › About & privacy › Story, photo and music credits.",
         ],
       },
       { title: "6. Contact", paragraphs: ["Questions about these terms: {email}."] },

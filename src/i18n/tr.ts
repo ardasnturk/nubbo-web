@@ -116,7 +116,7 @@ export const tr: BaseDictionary = {
       {
         title: "5. İçerik ve emeği geçenler",
         paragraphs: [
-          "{app}'daki hikâyeler, oyunlar, sorular ve cevaplar uygulama için yazılmıştır. Ninniler, kamu malı geleneksel ezgilerin uygulama için yapılmış düzenlemeleridir ve özgür lisanslı örneklenmiş enstrümanlarla (GeneralUser GS) çalınır. Doğa sesleri, CC0 kamu malı adanmasıyla yayımlanmış kayıtlardır. Emeği geçenlerin tam listesi uygulamada Büyükler › Hakkında ve gizlilik bölümündedir.",
+          "Oyunlar, Nubbo'nun kendi hikâyeleri ve Merak cevapları {app} için yazıldı. Klasik masallar (Grimm Kardeşler, Hans Christian Andersen, Ezop ve pek çok ülkenin halk masalları gibi) küçük çocuklar için yeniden anlatılmış, yeniden resimlenmiş kamu malı hikâyelerdir. Dünyadan resimli kitaplar CC BY 4.0 açık lisanslıdır ve {app} için uyarlanıp çevrildi; her kitapta yazarları, çizerleri ve kaynağı belirtilir. Yemek saati belgesellerinde kamu malı ve açık lisanslı fotoğraflar kullanılır, künyeleri uygulamada yer alır. Ninniler ve şarkılar uygulama için düzenlenmiş geleneksel, kamu malı melodilerdir ve serbest lisanslı örneklenmiş çalgılarla (GeneralUser GS) çalınır. Doğa sesleri CC0 kamu malı adamasıyla yayımlanmış kayıtlardır. Tüm künyeler uygulamada Büyükler › Hakkında ve gizlilik › Hikâye, fotoğraf ve müzik künyeleri bölümündedir.",
         ],
       },
       { title: "6. İletişim", paragraphs: ["Bu koşullarla ilgili sorularınız için: {email}."] },
